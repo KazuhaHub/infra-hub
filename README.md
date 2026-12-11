@@ -1,5 +1,11 @@
 # infra-hub
 
+> **This repository has moved.** The hub and the agent are developed and released in
+> [KazuhaHub/rackbook](https://github.com/KazuhaHub/rackbook) (`cmd/infra-hub`, `cmd/infra-agent`, `internal/fleet`,
+> [docs/fleet](https://github.com/KazuhaHub/rackbook/tree/main/docs/fleet)), with this repository's history. Releases
+> from v0.16.0 on are files of the Rackbook release with the same tag (same file names, same `SHA256SUMS`). v0.15.0 is
+> the last release here; it and the earlier ones stay downloadable. This repository is archived.
+
 A small hub and agent for managing a fleet of machines without SSH: signed configuration bundles, age-encrypted
 secrets and certificates, and a plain IP-plus-HTTPS network.
 
